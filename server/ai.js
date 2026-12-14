@@ -129,7 +129,7 @@ const KEYWORDS = {
   sofi: ['guion', 'guión', 'video', 'gancho'],
   tomi: ['edición', 'edicion', 'editar', 'grabar', 'video'],
   mateo: ['miniatura', 'título', 'titulo', 'thumbnail'],
-  nico: ['short', 'clip', 'tiktok', 'vertical'],
+  cata: ['short', 'clip', 'tiktok', 'vertical'],
   clara: ['canal', 'crear', 'cero', 'nombre', 'banner', 'comunidad'],
   pablo: ['seo', 'visitas', 'crecimiento', 'métrica', 'metrica', 'plan', '500'],
 };

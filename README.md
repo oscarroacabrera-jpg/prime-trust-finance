@@ -23,7 +23,7 @@ La oficina es el centro de mando de un canal de YouTube que se crea desde cero, 
 | Oficina del jefe | Bruno (Jefe del canal: reparte el trabajo y consolida) |
 | Contenido rentable | Lucía (Tendencias y temas), Diego (Nichos y monetización) |
 | Audiencia y horarios | Valen (Analista de audiencia), Ana (Horarios y calendario) |
-| Producción | Sofi (Guionista), Tomi (Video y edición), Mateo (Miniaturas y títulos), Nico (Shorts y clips) |
+| Producción | Sofi (Guionista), Tomi (Video y edición), Mateo (Miniaturas y títulos), Cata (Shorts y clips) |
 | Gestión del canal | Clara (Creación y gestión), Pablo (SEO y crecimiento) |
 
 Los botones rápidos sobre la barra de tareas lanzan los encargos más comunes: crear el canal desde cero, plan de 90 días, contenidos más rentables, público y hora exacta, y el primer video completo.
